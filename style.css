@@ -1,0 +1,579 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #334155;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e293b;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Hero / Cards Section (for homepage) */
+.hero {
+    padding: 40px;
+    text-align: center;
+    background-color: #e2e8f0;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #1e40af;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.card a:hover {
+    background-color: #1e3a8a;
+}
+/* ===================== Notes & Resources Page ===================== */
+
+/* Body and page layout */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;   /* full viewport height */
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: #f7f7f7;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    background-color: #1e40af;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #1e3a8a;
+}
+
+/* Resource Cards Section */
+.resources-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 50px;
+    background: linear-gradient(120deg, #f0f4f8, #e2e8f0);
+    border-radius: 10px;
+    flex: 1; /* stretch to fill vertical space */
+}
+
+/* Individual resource cards */
+.resource-card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.resource-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.resource-card h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.resource-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.resource-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #1e40af;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.resource-card a:hover {
+    background-color: #1e3a8a;
+    transform: scale(1.05);
+}
+
+/* Bottom Tips Section (Tighter spacing) */
+.bottom-message {
+    background-color: #f9fafb; /* light background */
+    padding: 50px 40px;         /* bigger padding to fill space */
+    margin: 40px 50px;
+    border-radius: 12px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.2;           /* tighter line spacing */
+}
+
+.bottom-message h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;        /* slightly smaller gap to the list */
+    text-align: center;
+    font-size: 28px;
+}
+
+.bottom-message ul {
+    list-style: disc;
+    padding-left: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.bottom-message li {
+    margin-bottom: 5px;         /* less space between each line */
+    color: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e40af;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+
+/* Class Schedule Page Styling */
+.schedule-section {
+    padding: 40px;
+    overflow-x: auto; /* horizontal scroll for small screens */
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.schedule-table th, .schedule-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+.schedule-table th {
+    background-color: #1e40af; /* header dark blue */
+    color: white;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f0f4f8; /* light grey for alternate rows */
+}
+
+.schedule-table td {
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+/* Hover effect for rows */
+.schedule-table tbody tr:hover {
+    background-color: #dbeafe; /* light blue on hover */
+}
+
+/* Color coding for subjects */
+.schedule-table td:contains("Economics") {
+    background-color: #ffedb5; /* light yellow */
+}
+
+.schedule-table td:contains("Accounting") {
+    background-color: #b5dfff; /* light blue */
+}
+
+.schedule-table td:contains("Business Mathematics") {
+    background-color: #c2f0c2; /* light green */
+}
+
+.schedule-table td:contains("English") {
+    background-color: #f8c2c2; /* light pink */
+}
+
+.schedule-table td:contains("UHQ") {
+    background-color: #d6c2f0; /* light purple */
+}
+
+.schedule-table td:contains("ICP") {
+    background-color: #f0d6c2; /* light orange */
+}
+/* Important Dates Page - Light Theme Colors */
+.dates-section {
+    padding: 40px;
+}
+
+.dates-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.dates-table th, .dates-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+.dates-table th {
+    background-color: #e0e7ff; /* very light blue header */
+    color: #1e3a8a; /* dark blue text */
+}
+
+.dates-table tbody tr:nth-child(even) {
+    background-color: #f9fafb; /* very light gray alternate rows */
+}
+
+/* Light color coding by type */
+.dates-table td.exam {
+    background-color: #fde2e2; /* soft red/pink */
+    color: #b91c1c; /* dark red text for readability */
+    font-weight: bold;
+}
+
+.dates-table td.sports {
+    background-color: #d1fae5; /* soft green */
+    color: #065f46; /* dark green text */
+    font-weight: bold;
+}
+
+.dates-table td.exhibition {
+    background-color: #dbeafe; /* soft blue */
+    color: #1e3a8a; /* dark blue text */
+    font-weight: bold;
+}
+
+.dates-table td.academic {
+    background-color: #fef9c3; /* soft yellow */
+    color: #78350f; /* dark yellow/brown text */
+    font-weight: bold;
+}
+
+.dates-table td.concert {
+    background-color: #ede9fe; /* soft purple */
+    color: #5b21b6; /* dark purple text */
+    font-weight: bold;
+}
+/* Month headings for Important Dates */
+.dates-section h2 {
+    text-align: center;
+    font-size: 28px;   /* larger font */
+    margin: 30px 0 20px 0;
+    color: #1e3a8a;    /* soft dark blue for heading */
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+    background-color: #f7f9fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+    background: #0f172a;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* ===== Navbar ===== */
+nav {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 12px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #555;
+}
+
+/* ===== Cards Section ===== */
+.cards {
+    display: flex;
+    padding: 30px 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card a {
+    text-decoration: none;
+    color: white;
+    background: #2563eb;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ===== Table (Schedule) ===== */
+table {
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #0f172a;
+    color: white;
+}
+
+td {
+    background: #f9fafb;
+}
+
+/* ===== Important Dates ===== */
+.month-title {
+    text-align: center;
+    font-size: 26px;
+    margin: 30px 0 15px;
+    color: #0f172a;
+}
+
+.event-box {
+    width: 90%;
+    margin: 10px auto;
+    padding: 12px 15px;
+    border-radius: 8px;
+    background: #e0f2fe;
+}
+
+.event-sports { background: #dcfce7; }
+.event-exam { background: #fee2e2; }
+.event-cultural { background: #fef9c3; }
+.event-workshop { background: #ede9fe; }
+
+/* ===== Resources ===== */
+.resource-list {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.resource-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+/* ===== Feedback Form ===== */
+.feedback-section {
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.feedback-section h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.feedback-section label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.feedback-section input,
+.feedback-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.feedback-section textarea {
+    resize: none;
+    height: 100px;
+}
+
+.feedback-section button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.feedback-section button:hover {
+    background: #1e40af;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0f172a;
+    color: white;
+    margin-top: 40px;
+}
